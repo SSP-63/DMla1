@@ -1,0 +1,13 @@
+Product,Region ,Q1,Q2,Q3,Q4
+Laptop,USA,20,27,31,45
+Laptop,Canada,17,21,27,29
+Laptop,India,27,21,31,37
+Laptop,China,37,34,41,48
+Mobile,USA,40,31,41,44
+Mobile,Canada,46.6,33.1,44.4,45.7
+Mobile,India,52.7,35.2,47.8,47.4
+Mobile,China,58.8,37.3,51.2,49.1
+Tablet,USA,64.9,39.4,54.6,50.8
+Tablet,Canada,71,41.5,58,52.5
+Tablet,India,77.1,43.6,61.4,54.2
+Tablet,China,83.2,45.7,64.8,55.9
